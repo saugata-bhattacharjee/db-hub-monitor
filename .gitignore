@@ -1,0 +1,11 @@
+# secrets and local files: never commit these
+.env
+.streamlit/secrets.toml
+.venv/
+__pycache__/
+.pytest_cache/
+.DS_Store
+# the live database and raw XML stay on the server
+data/*.sqlite*
+data/raw_xml/
+data/powerbi/

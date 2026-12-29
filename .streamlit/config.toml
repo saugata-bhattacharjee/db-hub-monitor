@@ -1,0 +1,48 @@
+[server]
+enableStaticServing = true
+
+[browser]
+gatherUsageStats = false
+
+[runner]
+magicEnabled = false
+
+[client]
+toolbarMode = "minimal"
+
+[theme]
+base = "light"
+primaryColor = "#1f6fd0"
+backgroundColor = "#f4f7fa"
+secondaryBackgroundColor = "#ffffff"
+textColor = "#14212e"
+borderColor = "#d5dde5"
+showWidgetBorder = true
+font = "Barlow, sans-serif"
+headingFont = "Barlow Semi Condensed, sans-serif"
+baseRadius = "6px"
+baseFontSize = 16
+
+[theme.sidebar]
+backgroundColor = "#12396b"
+secondaryBackgroundColor = "#1b4a86"
+textColor = "#ffffff"
+borderColor = "#2f5f9e"
+primaryColor = "#ffffff"
+
+[[theme.fontFaces]]
+family = "Barlow"
+url = "app/static/barlow-latin-400-normal.woff2"
+weight = 400
+[[theme.fontFaces]]
+family = "Barlow"
+url = "app/static/barlow-latin-500-normal.woff2"
+weight = 500
+[[theme.fontFaces]]
+family = "Barlow"
+url = "app/static/barlow-latin-600-normal.woff2"
+weight = 600
+[[theme.fontFaces]]
+family = "Barlow Semi Condensed"
+url = "app/static/barlow-semi-condensed-latin-600-normal.woff2"
+weight = 600

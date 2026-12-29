@@ -1,0 +1,70 @@
+code,reason_en,theme
+1,More information soon,Other
+2,Police operation,People on or near the track
+3,Fire service on the line,People on or near the track
+4,Short-notice staff shortage,Staff
+5,Medical care for a passenger,Passengers and stops
+6,Emergency brake pulled,Passengers and stops
+7,Unauthorised people on the line,People on or near the track
+8,Emergency doctor on the line,People on or near the track
+9,Effects of a strike,Staff
+10,Animals on the line,Weather and nature
+11,Storm,Weather and nature
+12,Waiting for a delayed ship,Knock-on from other trains
+13,Passport and customs checks,Passengers and stops
+14,Technical fault at the station,Track and signals
+15,Vandalism,People on or near the track
+16,Defusing of a wartime bomb,People on or near the track
+17,Damaged bridge,Track and signals
+18,Fallen tree on the line,Weather and nature
+19,Accident at a level crossing,People on or near the track
+20,Animals on the track,Weather and nature
+21,Waiting for connecting passengers,Knock-on from other trains
+22,Weather-related disruption,Weather and nature
+23,Stabilising operations,Knock-on from other trains
+24,Delay from abroad,Knock-on from other trains
+25,Adding extra carriages,Vehicle
+26,Uncoupling carriages,Vehicle
+28,Objects on the line,People on or near the track
+29,Replacement bus service,Other
+30,Staff shortage in the signal box,Staff
+31,Construction work,Construction
+32,Longer stop at the station,Passengers and stops
+33,Fault on the overhead line,Track and signals
+34,Signal fault,Track and signals
+35,Line closed,Track and signals
+36,Technical fault on the train,Vehicle
+37,Vehicle withdrawn at short notice,Vehicle
+38,Track fault,Track and signals
+39,Heavy traffic on the line,Knock-on from other trains
+40,Signal box fault,Track and signals
+41,Level crossing fault,Track and signals
+42,Unplanned speed restriction,Track and signals
+43,Delay of a train ahead,Knock-on from other trains
+44,Waiting for an oncoming train,Knock-on from other trains
+45,Another train has priority,Knock-on from other trains
+46,Another train has priority,Knock-on from other trains
+47,Train provided late,Vehicle
+48,Delay from the previous journey,Knock-on from other trains
+49,Short-notice staff absence,Staff
+50,Staff illness at short notice,Staff
+51,Staff delayed on a previous train,Staff
+52,Strike,Staff
+53,Effects of a storm,Weather and nature
+54,Limited track availability,Track and signals
+55,Fault on another train,Knock-on from other trains
+56,Charging the traction battery,Vehicle
+57,Additional stop,Passengers and stops
+58,Diversion,Track and signals
+59,Snow and ice,Weather and nature
+60,Reduced speed because of weather,Weather and nature
+61,Faulty door,Vehicle
+62,Fault on the train now fixed,Vehicle
+63,Technical inspection of the train,Vehicle
+64,Points failure,Track and signals
+65,Landslide,Weather and nature
+66,Flooding,Weather and nature
+67,Order by the authorities,People on or near the track
+68,High passenger numbers,Passengers and stops
+69,Train running at reduced speed,Vehicle
+99,Operational delay (no detail given),Other

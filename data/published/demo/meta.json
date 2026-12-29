@@ -1,0 +1,98 @@
+{
+ "mode": "demo",
+ "simulated": true,
+ "schema": "71e96220b6e9",
+ "built_at": "2026-12-28 00:06",
+ "first_day": "2026-11-16",
+ "last_day": "2026-12-13",
+ "n_days": 28,
+ "stops": 78400,
+ "poll_seconds": 120,
+ "checks": [
+  {
+   "name": "Every exported row arrived",
+   "ok": true,
+   "critical": true,
+   "detail": "78,400 rows exported, 78,400 rows loaded"
+  },
+  {
+   "name": "Files are unchanged since export",
+   "ok": true,
+   "critical": true,
+   "detail": "28 of 28 day files match their fingerprint"
+  },
+  {
+   "name": "Every row belongs to a known station",
+   "ok": true,
+   "critical": true,
+   "detail": "0 unmatched rows"
+  },
+  {
+   "name": "No row went missing on the way",
+   "ok": true,
+   "critical": true,
+   "detail": "78,400 loaded = 78,400 used + 0 set aside + 0 duplicates"
+  },
+  {
+   "name": "One row per train and stop",
+   "ok": true,
+   "critical": true,
+   "detail": "78,400 unique stops"
+  },
+  {
+   "name": "Few rows had to be set aside",
+   "ok": true,
+   "critical": false,
+   "detail": "0 rows (0.0%)"
+  },
+  {
+   "name": "Most arrivals have a confirmed time",
+   "ok": true,
+   "critical": false,
+   "detail": "2.3% of planned arrivals are unknown"
+  },
+  {
+   "name": "The latest day is complete",
+   "ok": true,
+   "critical": false,
+   "detail": "100% of the expected checks succeeded"
+  },
+  {
+   "name": "No station lost volume on the latest day",
+   "ok": true,
+   "critical": false,
+   "detail": "all within the usual range"
+  }
+ ],
+ "rejects": {},
+ "sources": {
+  "2026-11-16": "81f390bb1cde4489949e947065c55a511292",
+  "2026-11-17": "b4278a01cdcad8ccf6f8b711ea3d32e83fad",
+  "2026-11-18": "8ef2f9793c8c94a628d9ccaeab976eb40740",
+  "2026-11-19": "0ade31a5aa1e330d35cc5ab24454a5dd14a8",
+  "2026-11-20": "5f9f5d850d0380cb77a8f924d5912125c987",
+  "2026-11-21": "dcbda3b6c603861239a81811b6f11eab88ec",
+  "2026-11-22": "1f217d14b5b40140df5bbda6cc206f604a0a",
+  "2026-11-23": "09d04ed9d8c11ebbf51f6be418b1610961ef",
+  "2026-11-24": "5a1502a40d6be38af0bf006d3db5495ba138",
+  "2026-11-25": "997532f947f81e34da14915c9e0f03f10bd9",
+  "2026-11-26": "d0ae33d4d4b067008a20768985aba4f08947",
+  "2026-11-27": "5049ac8c0a82b55c2611ff2aad7c6c8184c5",
+  "2026-11-28": "98929933e5e56d075a966cf1705464879466",
+  "2026-11-29": "ecc50c8ec297e60d9ab9a834d9f2454547a7",
+  "2026-11-30": "c05bee5bf4cc5b53acef25e957534d58bc31",
+  "2026-12-01": "58645a2753e7cbda9983d159f41e242234eb",
+  "2026-12-02": "a190d13d57ea7e94afd07822f38babd03983",
+  "2026-12-03": "173ef153c78aab09ff8eec24303ed7d6a621",
+  "2026-12-04": "93b6791f54be90fd404b4be7e1ede074dbad",
+  "2026-12-05": "e7d2034f9e0b09f63bd51e644e9c475d7feb",
+  "2026-12-06": "6ee10f134fe55647919e8b1c2727f20f44b1",
+  "2026-12-07": "3f3557e897323ca32be5041c95ba87a02f40",
+  "2026-12-08": "aa8e39c4d7e68269f1d16db46b3fc7384b2a",
+  "2026-12-09": "7d40f281731931e0bd6500fbef4cd68e5b27",
+  "2026-12-10": "fab2124552d741d0353ffc9353c71059bb08",
+  "2026-12-11": "2ededc8e6d48c8681ab3cdc3d5260ddbdc4d",
+  "2026-12-12": "6c1926f034f6506e82fb71235b709df1229d",
+  "2026-12-13": "2007c9b6a8f7070d30b0dae221d153b7c79d"
+ }
+}

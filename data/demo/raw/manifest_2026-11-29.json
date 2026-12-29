@@ -1,0 +1,18 @@
+{
+ "day": "2026-11-29",
+ "exported_at": "2026-11-30 04:30:00",
+ "source": "SIMULATED, not real DB data",
+ "poll_seconds": 120,
+ "stops": {
+  "rows": 2370,
+  "sha256": "ecc50c8ec2973617dfdf9cadab4475c4bf94a24d00d5b946459cb096558c5dcd"
+ },
+ "forecasts": {
+  "rows": 10035,
+  "sha256": "e60d9ab9a8348f6ebb475c5f304a86531e4186138f2c510c1b501d8b6e7414fd"
+ },
+ "polls": {
+  "rows": 384,
+  "sha256": "d9f2454547a74d9efee2ffdc206ba61d2bb71c53b5683ba26a7dfcdb4c12b878"
+ }
+}
